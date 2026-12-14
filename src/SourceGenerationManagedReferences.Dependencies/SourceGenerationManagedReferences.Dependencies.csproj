@@ -6,7 +6,7 @@
 
   <ItemGroup>
     <!-- Add dependencies here -->
-    <PackageReference Include="System.Text.Json" Version="10.0.0" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
   <Target Name="SetTargetPathToDependencies" DependsOnTargets="ResolvePackageAssets" AfterTargets="GetTargetPathWithTargetPlatformMoniker">
